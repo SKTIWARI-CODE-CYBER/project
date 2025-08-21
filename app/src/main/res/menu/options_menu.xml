@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" >
+    <item
+        android:title="Profile"
+        android:id="@+id/menuProfile" />
+
+    <item
+        android:title="Settings"
+        android:id="@+id/menuSettings" />
+
+    <item
+        android:title="More Options"
+        android:id="@+id/menuMore" >
+
+<menu>
+             <item
+                 android:title="Devices"
+                 android:id="@+id/menuDevices"/>
+
+            <item
+                android:title="logout"
+                android:id="@+id/menulogout"/>
+        </menu>
+</item>
+    <item
+        android:title="Exit"
+        android:id="@+id/menuExit" />
+
+</menu>
